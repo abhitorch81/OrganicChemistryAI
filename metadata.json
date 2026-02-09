@@ -1,0 +1,7 @@
+{
+  "name": "O-Chem Catalyst",
+  "description": "An immersive, AI-powered organic chemistry solver and reaction simulator focusing on reaction mechanisms and benzene substitution through interactive visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
